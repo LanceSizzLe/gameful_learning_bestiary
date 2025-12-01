@@ -1,4 +1,4 @@
-# Gameful Learning Bestiary V2 🎮
+# Gameful Learning Bestiary
 
 ## Bold, Contemporary Design with Dark/Light Mode
 
