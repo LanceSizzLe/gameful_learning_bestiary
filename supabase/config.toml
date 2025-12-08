@@ -1,0 +1,7 @@
+project_id = "jodhqffkvcigtdqnkmkb"
+
+[functions.dungeon-master]
+verify_jwt = false
+
+[functions.encounter-simulator]
+verify_jwt = false
